@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite SpectralMatch."
+title: "SpectralMatch: Fuzzy Time-Frequency Landmark Audio Fingerprinting"
+type: software
+authors:
+  - name: "SpectralMatch contributors"
+version: 0.2.0
+date-released: 2026-12-23
+license: MIT

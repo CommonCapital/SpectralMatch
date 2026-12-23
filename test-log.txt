@@ -1,0 +1,8 @@
+test_wav_index_and_identify (test_cli.CLITest.test_wav_index_and_identify) ... ok
+test_recognition (test_engine.EngineTest.test_recognition) ... ok
+test_silence (test_engine.EngineTest.test_silence) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 20.088s
+
+OK

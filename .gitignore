@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+spectral_db/
+music_db/
+dist/
+build/
+.pytest_cache/
+benchmark-local.json
+.env
