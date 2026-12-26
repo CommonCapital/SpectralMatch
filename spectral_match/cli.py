@@ -15,7 +15,17 @@ def main():
     query.add_argument("audio")
     query.add_argument("--radius", type=float, default=2.0)
     query.add_argument("--neighbors", type=int, default=24)
+    subs.add_parser("studio", help="Open the desktop audio workspace")
     a = p.parse_args()
+    if a.command == "studio":
+        try:
+            from .studio import launch
+        except ImportError as exc:
+            if exc.name in {"tkinter", "_tkinter"}:
+                p.error("Studio requires Tk support for your Python installation.")
+            raise
+        launch(a.db, a.url, os.getenv("QDRANT_API_KEY"))
+        return
     engine = Engine(a.db, a.url, os.getenv("QDRANT_API_KEY"))
     try:
         if a.command == "index":

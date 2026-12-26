@@ -6,6 +6,10 @@ An experimental, original music recognizer inspired by classical audio-landmark 
 
 ![SpectralMatch pipeline from audio decoding through Fourier transform, landmark pairing, vector retrieval and temporal voting](docs/images/architecture.png)
 
+## Desktop workspace
+
+After installation, run `spectral-match studio` with a Tk-enabled Python. Choose **Add recordings** to index reference audio, then **Choose excerpt** to identify a clip. Session results show the matched title, time offset, and aligned votes. To open another local index, run `spectral-match --db /path/to/index studio`.
+
 ## Why fuzzy lookup is an advantage
 
 Classical Shazam-style fingerprinting encodes time-frequency landmark pairs into discrete hash keys. Slight quantization changes can make otherwise corresponding landmarks produce different keys. SpectralMatch instead searches a continuous neighborhood of weighted frequency and time values; this can recover displaced landmarks before verifying the temporal alignment.
